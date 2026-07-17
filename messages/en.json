@@ -1,0 +1,87 @@
+{
+  "common": {
+    "appName": "Abbon",
+    "ok": "OK",
+    "cancel": "Cancel",
+    "close": "Close",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  },
+  "nav": {
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "homeLink": "Back to home",
+    "changePhoto": "Change profile photo",
+    "language": "Language",
+    "thai": "Thai",
+    "english": "English"
+  },
+  "sidebar": {
+    "home": "Home",
+    "contact": "Contact",
+    "contactList": "List",
+    "contactCreate": "Create",
+    "currentLocation": "Current Location",
+    "locationDenied": "Unable to access your location. Please allow location permission.",
+    "locationUnsupported": "This browser does not support geolocation."
+  },
+  "footer": {
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "line": "Line",
+    "contactUs": "Contact us",
+    "rights": "All rights reserved"
+  },
+  "home": {
+    "title": "Home",
+    "welcome": "Welcome",
+    "subtitle": "Abbon Website Test",
+    "changePhoto": "Change photo"
+  },
+  "contactList": {
+    "title": "Contact List",
+    "name": "Full name",
+    "age": "Age",
+    "yearsOld": "years",
+    "actions": "Actions",
+    "delete": "Delete",
+    "deleteConfirmTitle": "Confirm delete",
+    "deleteConfirmMessage": "Remove {name} from the list?",
+    "searchPlaceholder": "Search by full name",
+    "searchHint": "Type at least 3 characters to start searching",
+    "clear": "Clear",
+    "empty": "No contacts found",
+    "total": "{total} contacts in total",
+    "showing": "Showing {from} - {to} of {total}",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page {page} of {totalPages}",
+    "createNew": "Create contact"
+  },
+  "contactForm": {
+    "title": "Create Contact",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "age": "Age",
+    "firstNamePlaceholder": "Enter first name",
+    "lastNamePlaceholder": "Enter last name",
+    "agePlaceholder": "Enter age",
+    "submit": "Submit",
+    "submitting": "Submitting...",
+    "backToList": "Back to contact list",
+    "successTitle": "Saved successfully",
+    "successMessage": "{name} has been added to the contact list.",
+    "errorTitle": "Could not save",
+    "errors": {
+      "firstNameRequired": "First name is required",
+      "lastNameRequired": "Last name is required",
+      "nameInvalid": "Letters only — no numbers or special characters",
+      "ageRequired": "Age is required",
+      "ageInvalid": "Age must be a number",
+      "ageRange": "Age must be between 1 and 120",
+      "submitFailed": "Could not save the contact. Please try again."
+    }
+  }
+}

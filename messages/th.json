@@ -1,0 +1,87 @@
+{
+  "common": {
+    "appName": "Abbon",
+    "ok": "ตกลง",
+    "cancel": "ยกเลิก",
+    "close": "ปิด",
+    "loading": "กำลังโหลด...",
+    "error": "เกิดข้อผิดพลาด",
+    "success": "สำเร็จ"
+  },
+  "nav": {
+    "openMenu": "เปิดเมนู",
+    "closeMenu": "ปิดเมนู",
+    "homeLink": "กลับหน้าแรก",
+    "changePhoto": "เปลี่ยนรูปโปรไฟล์",
+    "language": "ภาษา",
+    "thai": "ไทย",
+    "english": "อังกฤษ"
+  },
+  "sidebar": {
+    "home": "หน้าแรก",
+    "contact": "ผู้ติดต่อ",
+    "contactList": "รายชื่อผู้ติดต่อ",
+    "contactCreate": "เพิ่มผู้ติดต่อ",
+    "currentLocation": "ตำแหน่งปัจจุบัน",
+    "locationDenied": "ไม่สามารถเข้าถึงตำแหน่งได้ กรุณาอนุญาตสิทธิ์การเข้าถึงตำแหน่ง",
+    "locationUnsupported": "เบราว์เซอร์นี้ไม่รองรับการระบุตำแหน่ง"
+  },
+  "footer": {
+    "address": "ที่อยู่",
+    "phone": "โทรศัพท์",
+    "email": "อีเมล",
+    "line": "ไลน์",
+    "contactUs": "ติดต่อเรา",
+    "rights": "สงวนลิขสิทธิ์"
+  },
+  "home": {
+    "title": "หน้าแรก",
+    "welcome": "ยินดีต้อนรับ",
+    "subtitle": "แบบทดสอบเว็บไซต์ Abbon",
+    "changePhoto": "เปลี่ยนรูป"
+  },
+  "contactList": {
+    "title": "รายชื่อผู้ติดต่อ",
+    "name": "ชื่อ - นามสกุล",
+    "age": "อายุ",
+    "yearsOld": "ปี",
+    "actions": "จัดการ",
+    "delete": "ลบ",
+    "deleteConfirmTitle": "ยืนยันการลบ",
+    "deleteConfirmMessage": "ต้องการลบ {name} ออกจากรายชื่อใช่หรือไม่?",
+    "searchPlaceholder": "ค้นหาด้วยชื่อ - นามสกุล",
+    "searchHint": "พิมพ์อย่างน้อย 3 ตัวอักษรเพื่อเริ่มค้นหา",
+    "clear": "ล้างค่า",
+    "empty": "ไม่พบรายชื่อ",
+    "total": "ทั้งหมด {total} รายชื่อ",
+    "showing": "แสดง {from} - {to} จาก {total}",
+    "previous": "ก่อนหน้า",
+    "next": "ถัดไป",
+    "page": "หน้า {page} จาก {totalPages}",
+    "createNew": "เพิ่มผู้ติดต่อ"
+  },
+  "contactForm": {
+    "title": "เพิ่มผู้ติดต่อ",
+    "firstName": "ชื่อ",
+    "lastName": "นามสกุล",
+    "age": "อายุ",
+    "firstNamePlaceholder": "กรอกชื่อ",
+    "lastNamePlaceholder": "กรอกนามสกุล",
+    "agePlaceholder": "กรอกอายุ",
+    "submit": "บันทึก",
+    "submitting": "กำลังบันทึก...",
+    "backToList": "กลับไปหน้ารายชื่อ",
+    "successTitle": "บันทึกสำเร็จ",
+    "successMessage": "เพิ่ม {name} เข้าสู่รายชื่อเรียบร้อยแล้ว",
+    "errorTitle": "บันทึกไม่สำเร็จ",
+    "errors": {
+      "firstNameRequired": "กรุณากรอกชื่อ",
+      "lastNameRequired": "กรุณากรอกนามสกุล",
+      "nameInvalid": "ต้องเป็นตัวอักษรเท่านั้น ห้ามมีตัวเลขหรืออักขระพิเศษ",
+      "ageRequired": "กรุณากรอกอายุ",
+      "ageInvalid": "อายุต้องเป็นตัวเลขเท่านั้น",
+      "ageRange": "อายุต้องอยู่ระหว่าง 1 ถึง 120 ปี",
+      "submitFailed": "ไม่สามารถบันทึกข้อมูลได้ กรุณาลองใหม่อีกครั้ง"
+    }
+  }
+}
