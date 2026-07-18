@@ -50,7 +50,7 @@ export function Footer() {
                 className={linkClass}
               >
                 <span aria-hidden="true">💬</span>
-                {t("line")}: @abbon
+                {t("line")}: @webapp
               </a>
             </li>
           </ul>
@@ -58,7 +58,7 @@ export function Footer() {
       </div>
 
       <div className="border-t border-border px-4 py-4 text-center text-xs text-muted md:px-6">
-        © {new Date().getFullYear()} Abbon — {t("rights")}
+        © {new Date().getFullYear()} WebApp — {t("rights")}
       </div>
     </footer>
   );

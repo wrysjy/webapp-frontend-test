@@ -21,8 +21,8 @@ const notoSansThai = Noto_Sans_Thai({
 });
 
 export const metadata: Metadata = {
-  title: "Abbon Website Test",
-  description: "Abbon front-end test — Next.js, next-intl, Tailwind CSS",
+  title: "WebApp Website Test",
+  description: "WebApp front-end test — Next.js, next-intl, Tailwind CSS",
 };
 
 export function generateStaticParams() {

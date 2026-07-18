@@ -1,4 +1,4 @@
-const STORAGE_KEY = "abbon.profileImage";
+const STORAGE_KEY = "webapp.profileImage";
 
 /**
  * localStorage is an external system, so it's read through

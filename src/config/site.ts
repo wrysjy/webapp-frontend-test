@@ -5,8 +5,8 @@ export const siteConfig = {
     en: "199 Column Tower, 12th Floor, Ratchadaphisek Rd., Khlong Toei, Bangkok 10110, Thailand",
   },
   phone: "+66 2 123 4567",
-  email: "contact@abbon.co.th",
-  lineUrl: "https://line.me/R/ti/p/@abbon",
+  email: "contact@webapp.co.th",
+  lineUrl: "https://line.me/R/ti/p/@webapp",
 } as const;
 
 export const profileDefaults = {

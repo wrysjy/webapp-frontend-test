@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Abbon",
+    "appName": "WebApp",
     "ok": "OK",
     "cancel": "Cancel",
     "close": "Close",
@@ -37,7 +37,7 @@
   "home": {
     "title": "Home",
     "welcome": "Welcome",
-    "subtitle": "Abbon Website Test",
+    "subtitle": "WebApp Website Test",
     "changePhoto": "Change photo"
   },
   "contactList": {

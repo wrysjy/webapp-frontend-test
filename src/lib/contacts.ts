@@ -91,12 +91,12 @@ function seedContacts(count: number): Contact[] {
  * survive reloads — otherwise deletes would silently reappear while editing.
  */
 const globalStore = globalThis as typeof globalThis & {
-  __abbonContacts?: Contact[];
+  __webappContacts?: Contact[];
 };
 
-globalStore.__abbonContacts ??= seedContacts(MAX_CONTACTS);
+globalStore.__webappContacts ??= seedContacts(MAX_CONTACTS);
 
-const store = globalStore.__abbonContacts;
+const store = globalStore.__webappContacts;
 
 function matchesSearch(contact: Contact, search: string) {
   const haystack = `${contact.firstName} ${contact.lastName}`.toLowerCase();

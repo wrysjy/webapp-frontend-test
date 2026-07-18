@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "Abbon",
+    "appName": "WebApp",
     "ok": "ตกลง",
     "cancel": "ยกเลิก",
     "close": "ปิด",
@@ -37,7 +37,7 @@
   "home": {
     "title": "หน้าแรก",
     "welcome": "ยินดีต้อนรับ",
-    "subtitle": "แบบทดสอบเว็บไซต์ Abbon",
+    "subtitle": "แบบทดสอบเว็บไซต์ WebApp",
     "changePhoto": "เปลี่ยนรูป"
   },
   "contactList": {

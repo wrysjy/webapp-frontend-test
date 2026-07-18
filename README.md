@@ -1,6 +1,6 @@
-# Abbon Website Test
+# WebApp Website Test
 
-แบบทดสอบ front-end ของ Abbon — เว็บแอปรองรับ 2 ภาษา (ไทย/อังกฤษ) พร้อมระบบจัดการรายชื่อผู้ติดต่อ
+แบบทดสอบ front-end ของ WebApp — เว็บแอปรองรับ 2 ภาษา (ไทย/อังกฤษ) พร้อมระบบจัดการรายชื่อผู้ติดต่อ
 
 ## การรัน
 
@@ -62,11 +62,3 @@ src/app/api/contacts/          GET (search+pagination), POST, DELETE
 | 8a-b | Validate ชื่อ (string) / อายุ (number) | `validation.ts` (รองรับชื่อภาษาไทย) |
 | 8c | Submit + success/error modal | `ContactForm.tsx` + `Modal.tsx` |
 | 8d | กลับหน้า Contact List | กด OK ใน success modal |
-
-## รายละเอียดที่ใส่ใจเพิ่ม
-
-- **รูปโปรไฟล์ sync กัน** — navbar กับหน้า Home อ่าน/เขียน state เดียวกัน แก้ที่ไหนก็เปลี่ยนทั้งคู่ และค้างอยู่หลัง reload
-- **ลบรายการสุดท้ายของหน้าสุดท้าย** — ระบบถอยกลับหน้าก่อนหน้าให้เอง ไม่ค้างหน้าว่าง
-- **Search แข่งกัน** — ใช้ `AbortController` กันผลลัพธ์เก่าตอบทับผลใหม่
-- **Validate สองชั้น** — client และ server ใช้ logic เดียวกัน เรียก API ตรงๆ ก็ยัง validate
-- **Accessibility** — `aria-label`/`aria-expanded`/`role="alert"`, modal ปิดด้วย Esc และ focus เข้า dialog

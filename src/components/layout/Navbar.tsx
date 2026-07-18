@@ -45,7 +45,7 @@ export function Navbar() {
           <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand text-base font-bold text-white">
             A
           </span>
-          <span className="text-lg font-semibold tracking-tight">Abbon</span>
+          <span className="text-lg font-semibold tracking-tight">WebApp</span>
         </Link>
 
         <div className="ml-auto flex items-center gap-2 md:gap-4">
